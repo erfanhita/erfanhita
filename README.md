@@ -13,7 +13,7 @@ I build multi-platform software products and deterministic technical SEO systems
 | Project | Domain | Stack | Access | Summary |
 | :--- | :--- | :--- | :--- | :--- |
 | **[ARZHIVA](https://github.com/erfanhita/arzhiva)** | Cross-Platform Software | Kotlin Multiplatform, Compose Multiplatform, Room, Koin, TDLib | Open Source (Apache 2.0) | Encrypted personal cloud vault for Android, Windows, Linux, and macOS backed by private Telegram channels, with AES-256-GCM encryption, offline indexing, local WebDAV, and LAN/QR pairing. |
-| **SerpTect** | Technical SEO Systems | Python, Scrapy, Playwright, FastAPI, SQLite, MCP | Private Repository | Automated SEO operations engine (`225` Python modules) combining multi-engine web crawling, SERP-first `21`-field page architecture mapping, Schema/GEO audits, and `301` redirect synthesis. |
+| **[SerpTect](https://github.com/erfanhita/serptect)** | Technical SEO Systems | Python, Scrapy, Playwright, FastAPI, SQLite, MCP | Public Repository | Automated SEO operations engine (`226` Python modules) combining multi-engine web crawling, SERP-first `21`-field page architecture mapping, Schema/GEO audits, FastAPI Web UI, and `301` redirect synthesis. |
 | **RATA Note** | Mobile Application | Flutter, Dart, BLoC, Hive, Local Notifications | Released (Cafe Bazaar & Myket) · Closed Source | Offline-first bilingual (`EN`/`FA`) notes, rich long-form writer, PDF viewer, Pomodoro focus timer, and to-do planner with automatic Gregorian/Jalali calendar switching. |
 | **Babri Khan** | Mobile Game | Android Kotlin, Jetpack Compose, Material 3, AudioTrack | Released (Cafe Bazaar & Myket) · Closed Source | Native Persian word-guessing party game with gyroscope tilt gameplay, multi-team competition across `1,500+` curated cards, and multi-flavor store builds. |
 
@@ -27,3 +27,4 @@ I build multi-platform software products and deterministic technical SEO systems
 
 - **Profile:** [github.com/erfanhita](https://github.com/erfanhita)
 - **ARZHIVA (Open Source):** [github.com/erfanhita/arzhiva](https://github.com/erfanhita/arzhiva)
+- **SerpTect (Public Code + Web UI):** [github.com/erfanhita/serptect](https://github.com/erfanhita/serptect)

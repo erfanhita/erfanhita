@@ -1,62 +1,58 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Erfan Hita — Technical SEO Architect and Software Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Erfan Hita — Technical SEO Architect and Software Engineer">
   <defs>
     <linearGradient id="seoWarm" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#F6F1E7"/>
-      <stop offset="100%" stop-color="#EDE4D4"/>
+      <stop offset="100%" stop-color="#ECE2D0"/>
     </linearGradient>
     <linearGradient id="devCool" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#EBF1F6"/>
-      <stop offset="100%" stop-color="#E0E9F1"/>
+      <stop offset="100%" stop-color="#DDE7F0"/>
     </linearGradient>
   </defs>
 
-  <!-- Outer Editorial Frame -->
-  <rect x="0.5" y="0.5" width="599.5" height="259" fill="url(#seoWarm)"/>
-  <rect x="600" y="0.5" width="599.5" height="259" fill="url(#devCool)"/>
-  <rect x="0.5" y="0.5" width="1199" height="259" fill="none" stroke="#141413" stroke-opacity="0.16" stroke-width="1"/>
+  <!-- Split Editorial Canvas -->
+  <rect x="0.5" y="0.5" width="599.5" height="359" fill="url(#seoWarm)"/>
+  <rect x="600" y="0.5" width="599.5" height="359" fill="url(#devCool)"/>
+  <rect x="0.5" y="0.5" width="1199" height="359" fill="none" stroke="#141413" stroke-opacity="0.16" stroke-width="1"/>
 
-  <!-- Subtle Hairline Grid (Non-slop, calibrated 0.06 opacity) -->
+  <!-- Calibrated Structural Grid -->
   <g stroke="#141413" stroke-opacity="0.06" stroke-width="1">
-    <line x1="150" y1="0" x2="150" y2="260"/>
-    <line x1="300" y1="0" x2="300" y2="260"/>
-    <line x1="450" y1="0" x2="450" y2="260"/>
-    <line x1="750" y1="0" x2="750" y2="260"/>
-    <line x1="900" y1="0" x2="900" y2="260"/>
-    <line x1="1050" y1="0" x2="1050" y2="260"/>
-    <line x1="0" y1="65" x2="1200" y2="65"/>
-    <line x1="0" y1="195" x2="1200" y2="195"/>
+    <line x1="200" y1="0" x2="200" y2="360"/>
+    <line x1="400" y1="0" x2="400" y2="360"/>
+    <line x1="800" y1="0" x2="800" y2="360"/>
+    <line x1="1000" y1="0" x2="1000" y2="360"/>
+    <line x1="0" y1="90" x2="1200" y2="90"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
   </g>
 
-  <!-- Center 1px Split Diptych Seam + Matte 50/50 Marker -->
-  <line x1="600" y1="0" x2="600" y2="260" stroke="#141413" stroke-opacity="0.26" stroke-width="1"/>
-  <rect x="572" y="18" width="56" height="22" rx="2" fill="#FCFBF8" stroke="#141413" stroke-opacity="0.25" stroke-width="1"/>
-  <text x="600" y="33" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#3A3834" letter-spacing="0.06em">50 / 50</text>
+  <!-- Hairline Seam -->
+  <line x1="600" y1="0" x2="600" y2="360" stroke="#141413" stroke-opacity="0.24" stroke-width="1.5"/>
 
-  <!-- Left Half: 01 SEARCH & ARCHITECTURE (SEO) -->
-  <text x="48" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#6E5528" letter-spacing="0.12em">01 — SEARCH &amp; ARCHITECTURE</text>
-  <text x="48" y="108" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="500" fill="#141413" letter-spacing="-0.02em">Technical SEO</text>
-  <text x="48" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" fill="#4A4843">SERP-First Page Architecture · Crawling · Schema/GEO</text>
+  <!-- Prominent Identity Plate -->
+  <rect x="405" y="22" width="390" height="58" rx="4" fill="#FCFBF8" stroke="#141413" stroke-opacity="0.22" stroke-width="1.2"/>
+  <text x="600" y="59" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="600" fill="#141413" letter-spacing="0.01em">Erfan Hita</text>
 
-  <!-- Minimalist Bronze Growth Step Graphic -->
-  <g transform="translate(48, 178)">
-    <rect x="0" y="28" width="28" height="10" fill="#6E5528" fill-opacity="0.22" stroke="#6E5528" stroke-opacity="0.5"/>
-    <rect x="34" y="20" width="28" height="18" fill="#6E5528" fill-opacity="0.34" stroke="#6E5528" stroke-opacity="0.6"/>
-    <rect x="68" y="10" width="28" height="28" fill="#6E5528" fill-opacity="0.52" stroke="#6E5528" stroke-opacity="0.75"/>
-    <rect x="102" y="0" width="28" height="38" fill="#6E5528"/>
-    <text x="148" y="25" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#6E5528">SerpTect · Python · MCP</text>
+  <!-- Left Pillar: Technical SEO -->
+  <text x="56" y="168" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="500" fill="#141413" letter-spacing="-0.02em">Technical SEO</text>
+  <text x="56" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="500" fill="#4A4843">Architecture · Crawling · Python</text>
+
+  <g transform="translate(56, 266)">
+    <rect x="0" y="32" width="28" height="12" fill="#6E5528" fill-opacity="0.25" stroke="#6E5528" stroke-opacity="0.55"/>
+    <rect x="36" y="22" width="28" height="22" fill="#6E5528" fill-opacity="0.4" stroke="#6E5528" stroke-opacity="0.65"/>
+    <rect x="72" y="12" width="28" height="32" fill="#6E5528" fill-opacity="0.6" stroke="#6E5528" stroke-opacity="0.8"/>
+    <rect x="108" y="0" width="28" height="44" fill="#6E5528"/>
+    <text x="156" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" font-weight="600" fill="#6E5528">SerpTect · GEO</text>
   </g>
 
-  <!-- Right Half: 02 CODE & PRODUCTS (DEV) -->
-  <text x="1152" y="54" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#234E5E" letter-spacing="0.12em">CODE &amp; PRODUCTS — 02</text>
-  <text x="1152" y="108" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="500" fill="#141413" letter-spacing="-0.02em">Software Engineering</text>
-  <text x="1152" y="144" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15" fill="#4A4843">Kotlin Multiplatform · Flutter · Clean Architecture</text>
+  <!-- Right Pillar: Software Engineering -->
+  <text x="1144" y="168" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="48" font-weight="500" fill="#141413" letter-spacing="-0.02em">Software Eng.</text>
+  <text x="1144" y="214" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="500" fill="#4A4843">Kotlin Multiplatform · Flutter</text>
 
-  <!-- Minimalist Slate-Teal Code Block Graphic -->
-  <g transform="translate(862, 178)">
-    <rect x="172" y="2" width="118" height="36" rx="2" fill="#FCFBF8" stroke="#234E5E" stroke-opacity="0.35"/>
-    <line x1="184" y1="13" x2="232" y2="13" stroke="#234E5E" stroke-width="3" stroke-linecap="round"/>
-    <line x1="240" y1="13" x2="274" y2="13" stroke="#6E5528" stroke-width="3" stroke-linecap="round"/>
-    <line x1="184" y1="25" x2="258" y2="25" stroke="#234E5E" stroke-opacity="0.45" stroke-width="3" stroke-linecap="round"/>
-    <text x="158" y="25" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#234E5E">ARZHIVA · RATA · Babri Khan</text>
+  <g transform="translate(808, 266)">
+    <rect x="208" y="2" width="128" height="42" rx="3" fill="#FCFBF8" stroke="#234E5E" stroke-opacity="0.4" stroke-width="1.2"/>
+    <line x1="222" y1="16" x2="274" y2="16" stroke="#234E5E" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="284" y1="16" x2="322" y2="16" stroke="#6E5528" stroke-width="3.5" stroke-linecap="round"/>
+    <line x1="222" y1="30" x2="306" y2="30" stroke="#234E5E" stroke-opacity="0.45" stroke-width="3.5" stroke-linecap="round"/>
+    <text x="188" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="19" font-weight="600" fill="#234E5E">ARZHIVA · RATA</text>
   </g>
 </svg>
